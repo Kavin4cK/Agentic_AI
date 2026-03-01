@@ -1,0 +1,82 @@
+﻿c:\Users\chinm\Desktop\agen
+ticai\backend\venv\Scripts\
+python.exe : C:\Users\chinm
+\Desktop\agenticai\backend\
+venv\Lib\site-packages\pyte
+st_asyncio\plugin.py:208: 
+PytestDeprecationWarning: 
+The configuration option "a
+syncio_default_fixture_loop
+_scope" is unset.
+At line:1 char:1
++ c:\Users\chinm\Desktop\ag
+enticai\backend\venv\Script
+s\python.exe -m p ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (C:\  
+  Users\chinm\...cope" i   
+ s unset.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+The event loop scope for 
+asynchronous fixtures will 
+default to the fixture 
+caching scope. Future 
+versions of pytest-asyncio 
+will default the loop 
+scope for asynchronous 
+fixtures to function 
+scope. Set the default 
+fixture loop scope 
+explicitly in order to 
+avoid unexpected behavior 
+in the future. Valid 
+fixture loop scopes are: 
+"function", "class", 
+"module", "package", 
+"session"
+
+  warnings.warn(PytestDepre
+cationWarning(_DEFAULT_FIXT
+URE_LOOP_SCOPE_UNSET))
+============================= test session starts =============================
+platform win32 -- Python 3.12.5, pytest-8.3.3, pluggy-1.6.0 -- C:\Users\chinm\Desktop\agenticai\backend\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\chinm\Desktop\agenticai\backend
+plugins: anyio-4.12.1, asyncio-0.24.0
+asyncio: mode=Mode.STRICT, default_loop_scope=None
+collecting ... collected 13 items
+
+tests/test_api.py::TestHealthCheck::test_health_endpoint PASSED          [  7%]
+tests/test_api.py::TestHealthCheck::test_health_has_version PASSED       [ 15%]
+tests/test_api.py::TestMetrics::test_metrics_endpoint PASSED             [ 23%]
+tests/test_api.py::TestDocs::test_openapi_docs_available PASSED          [ 30%]
+tests/test_api.py::TestDocs::test_redoc_available PASSED                 [ 38%]
+tests/test_api.py::TestChatAPI::test_create_conversation PASSED          [ 46%]
+tests/test_api.py::TestChatAPI::test_list_conversations PASSED           [ 53%]
+tests/test_api.py::TestChatAPI::test_get_nonexistent_conversation PASSED [ 61%]
+tests/test_api.py::TestChatAPI::test_delete_nonexistent_conversation PASSED [ 69%]
+tests/test_api.py::TestDocumentAPI::test_list_documents PASSED           [ 76%]
+tests/test_api.py::TestDocumentAPI::test_upload_unsupported_file PASSED  [ 84%]
+tests/test_api.py::TestDocumentAPI::test_upload_text_file PASSED         [ 92%]
+tests/test_api.py::TestDocumentAPI::test_upload_empty_file PASSED        [100%]
+
+============================== warnings summary ===============================
+venv\Lib\site-packages\langchain_google_genai\chat_models.py:47
+  C:\Users\chinm\Desktop\agenticai\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py:47: FutureWarning: 
+  
+  All support for the `google.generativeai` package has ended. It will no longer be receiving 
+  updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+  See README for more details:
+  
+  https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+  
+    from google.generativeai.caching import CachedContent  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 13 passed, 1 warning in 6.00s ========================
